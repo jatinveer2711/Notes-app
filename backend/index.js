@@ -9,7 +9,7 @@ app.use(express.json())
 app.use(cors())
 
 dotenv.config()
-const port = process.env.PORT
+const port = process.env.PORT || 5000
 const Mongo_URI = process.env.MONGO_URI
 
 // database code her
