@@ -25,7 +25,7 @@ export default function Signup() {
 
         e.preventDefault() ; 
         try {
-            const res = await axios.post('http://localhost:4000/api/user/signup',formData);
+            const res = await axios.post('https://notes-app-3-backend.onrender.com/api/user/signup',formData);
             if(res.status === 201){
                navigate('/login');
             }

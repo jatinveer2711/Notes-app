@@ -1,7 +1,7 @@
 import React from 'react'
 // import Navbar from './components/Navbar'
 import Signup from './pages/Signup'
-import Login from './pages/login'
+import Login from './pages/Login'
 import Home from './pages/Home'
 import { Routes, Route } from 'react-router-dom'
 

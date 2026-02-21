@@ -20,7 +20,7 @@ export default function Login() {
       e.preventDefault() ;
       setError("");
       try {
-        const res = await axios.post('http://localhost:4000/api/user/login',formData)
+        const res = await axios.post('https://notes-app-3-backend.onrender.com/api/user/login',formData)
        
         if(res.status === 200){
           localStorage.setItem("token",res.data.token);

@@ -48,7 +48,7 @@ export default function Home() {
     const create = async (e) => {
         e.preventDefault();
         try {
-            const newContent = await axios.post('http://localhost:4000/api/notes/create', createcontent, {
+            const newContent = await axios.post('https://notes-app-3-backend.onrender.com/api/notes/create', createcontent, {
                 headers: {
                     Authorization: `Bearer ${localStorage.getItem("token")}`
                 }
@@ -73,7 +73,7 @@ export default function Home() {
         setLoading(true);
         setError("")
         try {
-            const allContent = await axios.get('http://localhost:4000/api/notes/get', {
+            const allContent = await axios.get('https://notes-app-3-backend.onrender.com/api/notes/get', {
                 headers: {
                     Authorization: `Bearer ${localStorage.getItem("token")}`
                 }
@@ -96,7 +96,7 @@ export default function Home() {
         const id = editId;
         try {
             if (!id) return;
-            const updated = await axios.put(`http://localhost:4000/api/notes/update/${id}`, editContent, {
+            const updated = await axios.put(`https://notes-app-3-backend.onrender.com/api/notes/update/${id}`, editContent, {
                 headers: {
                     Authorization: `Bearer ${localStorage.getItem("token")}`
                 }
@@ -119,7 +119,7 @@ export default function Home() {
     // delete content
     const deleteContent =  async (id)=>{
         try {
-            const res = await axios.delete(`http://localhost:4000/api/notes/delete/${id}`,{
+            const res = await axios.delete(`https://notes-app-3-backend.onrender.com/api/notes/delete/${id}`,{
                 headers: {
                     Authorization: `Bearer ${localStorage.getItem("token")}`
                 }
