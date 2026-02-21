@@ -182,7 +182,7 @@ export default function Home() {
             placeholder="Note title"
             value={editId ? editContent.tittle : createcontent.tittle}
             onChange={handleChange}
-            className="w-full border border-gray-300 dark:border-gray-600 bg-transparent p-3 rounded-lg focus:ring-2 focus:ring-purple-500 outline-none"
+            className="w-full border text-white border-gray-300 dark:border-gray-600 bg-transparent p-3 rounded-lg focus:ring-2 focus:ring-purple-500 outline-none"
             required
         />
 
@@ -191,7 +191,7 @@ export default function Home() {
             placeholder="Write your note..."
             value={editId ? editContent.content : createcontent.content}
             onChange={handleChange}
-            className="w-full border border-gray-300 dark:border-gray-600 bg-transparent p-3 rounded-lg h-28 focus:ring-2 focus:ring-purple-500 outline-none"
+            className="w-full border text-white border-gray-300 dark:border-gray-600 bg-transparent p-3 rounded-lg h-28 focus:ring-2 focus:ring-purple-500 outline-none"
             required
         />
 
